@@ -82,7 +82,7 @@ I'm a frontend-focused web developer passionate about creating modern, responsiv
 
 Built my personal portfolio to showcase projects, skills, and resume.
 
-🔗 **Portfolio:** *(Add your portfolio link here)*
+🔗 **Portfolio:** *https://portfolio-liart-three-yucqgfyrz5.vercel.app/*
 
 ---
 
